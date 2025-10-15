@@ -1,0 +1,9 @@
+{
+	"validUserInput": {
+		"email": "johndoe@kmail.com",
+		"firstName": "john",
+		"lastName": "doe",
+		"password": "123456",
+		"username": "johndoe"
+	}
+}
